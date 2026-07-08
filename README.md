@@ -2,22 +2,22 @@
 
 Um projeto simples de **botão de compartilhamento com tooltip** usando HTML e CSS.
 
-## ✨ Sobre
+## Sobre
 
 Este projeto demonstra como criar um **share button com ícones de redes sociais e tooltip**, ideal para sites modernos.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML
 - CSS
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
 - Botão de compartilhamento
 - Tooltip com ícones sociais
 - Animação simples no hover
 
-## 🚀 Como usar
+## Como usar
 
 1. Baixe ou clone o repositório  
 2. Abra o arquivo `index.html` no navegador
